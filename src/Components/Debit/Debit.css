@@ -1,0 +1,103 @@
+.hidden {
+  display: none;
+}
+
+.debit-container {
+  background: rgba(0, 0, 0, 0.9);
+  color: white;
+  width: 50%;
+  flex: 1;
+  min-height: 300px;
+  position: relative;
+}
+
+.heading-debit {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  border-bottom: 1px solid #333;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.heading-debit h4 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.heading-debit p {
+  background: #dc3545;
+  color: white;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.heading-debit p:hover {
+  transform: scale(1.1);
+}
+
+.body-debit {
+  padding: 15px;
+  padding-bottom: 60px; /* Space for the total section */
+}
+
+.debit-input {
+  margin-bottom: 15px;
+}
+
+.debit-input form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.debit-input input {
+  padding: 10px;
+  border: 1px solid #555;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 14px;
+}
+
+.debit-input input::placeholder {
+  color: #ccc;
+}
+
+.debit-input button {
+  padding: 10px;
+  background: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.debit-input button:hover {
+  background: #c82333;
+}
+
+.debit-total {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 15px 20px;
+  background: rgba(128, 0, 0, 0.2);
+  border-top: 1px solid #333;
+}
+
+.debit-total h4 {
+  color: #dc3545;
+  font-size: 16px;
+}

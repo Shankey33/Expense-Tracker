@@ -1,0 +1,104 @@
+.hidden {
+  display: none;
+}
+
+.credit-container {
+  background: rgba(0, 0, 0, 0.9);
+  color: white;
+  border-right: 1px solid #8a2be2;
+  width: 50%;
+  flex: 1;
+  min-height: 300px;
+  position: relative;
+}
+
+.heading-credit {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  border-bottom: 1px solid #333;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.heading-credit h4 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.heading-credit p {
+  background: #28a745;
+  color: white;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.heading-credit p:hover {
+  transform: scale(1.1);
+}
+
+.body-credit {
+  padding: 15px;
+  padding-bottom: 60px; /* Space for the total section */
+}
+
+.credit-input {
+  margin-bottom: 15px;
+}
+
+.credit-input form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.credit-input input {
+  padding: 10px;
+  border: 1px solid #555;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 14px;
+}
+
+.credit-input input::placeholder {
+  color: #ccc;
+}
+
+.credit-input button {
+  padding: 10px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.credit-input button:hover {
+  background: #218838;
+}
+
+.credit-total {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 15px 20px;
+  background: rgba(0, 128, 0, 0.2);
+  border-top: 1px solid #333;
+}
+
+.credit-total h4 {
+  color: #28a745;
+  font-size: 16px;
+}
